@@ -1,0 +1,286 @@
+{
+ "id": "in-banks",
+ "version": 1,
+ "label": "Indian banks, cards and UPI apps",
+ "formats": [
+  {
+   "id": "hdfc-savings",
+   "bank": "HDFC Bank",
+   "kind": "savings",
+   "needs": [
+    "^narration$",
+    "withdrawal amt",
+    "deposit amt"
+   ],
+   "cols": {
+    "date": [
+     "^date$"
+    ],
+    "description": [
+     "^narration$"
+    ],
+    "reference": [
+     "chq\\.?\\s?\\/?\\s?ref"
+    ],
+    "debit": [
+     "withdrawal amt"
+    ],
+    "credit": [
+     "deposit amt"
+    ],
+    "balance": [
+     "closing balance"
+    ]
+   },
+   "dateFormat": "DMY"
+  },
+  {
+   "id": "icici-savings",
+   "bank": "ICICI Bank",
+   "kind": "savings",
+   "needs": [
+    "transaction remarks",
+    "withdrawal amount",
+    "deposit amount"
+   ],
+   "cols": {
+    "date": [
+     "^transaction date$",
+     "^value date$"
+    ],
+    "description": [
+     "transaction remarks"
+    ],
+    "reference": [
+     "cheque number"
+    ],
+    "debit": [
+     "withdrawal amount"
+    ],
+    "credit": [
+     "deposit amount"
+    ],
+    "balance": [
+     "^balance"
+    ]
+   },
+   "dateFormat": "DMY"
+  },
+  {
+   "id": "sbi-savings",
+   "bank": "State Bank of India",
+   "kind": "savings",
+   "needs": [
+    "^txn date$",
+    "^description$",
+    "^debit$",
+    "^credit$"
+   ],
+   "cols": {
+    "date": [
+     "^txn date$"
+    ],
+    "description": [
+     "^description$"
+    ],
+    "reference": [
+     "ref no",
+     "cheque"
+    ],
+    "debit": [
+     "^debit$"
+    ],
+    "credit": [
+     "^credit$"
+    ],
+    "balance": [
+     "^balance$"
+    ]
+   },
+   "dateFormat": "DMY"
+  },
+  {
+   "id": "axis-savings",
+   "bank": "Axis Bank",
+   "kind": "savings",
+   "needs": [
+    "^tran date$",
+    "^particulars$",
+    "^dr$",
+    "^cr$"
+   ],
+   "cols": {
+    "date": [
+     "^tran date$"
+    ],
+    "description": [
+     "^particulars$"
+    ],
+    "reference": [
+     "^chqno$",
+     "chq"
+    ],
+    "debit": [
+     "^dr$"
+    ],
+    "credit": [
+     "^cr$"
+    ],
+    "balance": [
+     "^bal$"
+    ]
+   },
+   "dateFormat": "DMY"
+  },
+  {
+   "id": "kotak-savings",
+   "bank": "Kotak Mahindra Bank",
+   "kind": "savings",
+   "needs": [
+    "^description$",
+    "chq ?\\/ ?ref",
+    "^dr ?\\/ ?cr$"
+   ],
+   "cols": {
+    "date": [
+     "^transaction date$",
+     "^date$"
+    ],
+    "description": [
+     "^description$"
+    ],
+    "reference": [
+     "chq ?\\/ ?ref"
+    ],
+    "amount": [
+     "^amount$"
+    ],
+    "type": [
+     "^dr ?\\/ ?cr$"
+    ],
+    "balance": [
+     "^balance$"
+    ]
+   },
+   "dateFormat": "DMY"
+  },
+  {
+   "id": "idfc-savings",
+   "bank": "IDFC FIRST Bank",
+   "kind": "savings",
+   "needs": [
+    "^transaction date$",
+    "^particulars$",
+    "^cheq",
+    "^debit$",
+    "^credit$"
+   ],
+   "cols": {
+    "date": [
+     "^transaction date$"
+    ],
+    "description": [
+     "^particulars$"
+    ],
+    "reference": [
+     "^cheq"
+    ],
+    "debit": [
+     "^debit$"
+    ],
+    "credit": [
+     "^credit$"
+    ],
+    "balance": [
+     "^balance$"
+    ]
+   },
+   "dateFormat": "DMY"
+  },
+  {
+   "id": "icici-card",
+   "bank": "ICICI Bank",
+   "kind": "card",
+   "needs": [
+    "^transaction date$",
+    "^details$",
+    "^amount ?\\(inr\\)$"
+   ],
+   "cols": {
+    "date": [
+     "^transaction date$"
+    ],
+    "description": [
+     "^details$"
+    ],
+    "reference": [
+     "reference"
+    ],
+    "amount": [
+     "^amount ?\\(inr\\)$"
+    ]
+   },
+   "dateFormat": "DMY",
+   "negativeIs": "income"
+  },
+  {
+   "id": "hdfc-card",
+   "bank": "HDFC Bank",
+   "kind": "card",
+   "needs": [
+    "^description$",
+    "^amount$",
+    "^debit ?\\/ ?credit$"
+   ],
+   "cols": {
+    "date": [
+     "^date$",
+     "date"
+    ],
+    "description": [
+     "^description$"
+    ],
+    "amount": [
+     "^amount$"
+    ],
+    "type": [
+     "^debit ?\\/ ?credit$"
+    ]
+   },
+   "dateFormat": "DMY",
+   "negativeIs": "income"
+  },
+  {
+   "id": "paytm-upi",
+   "bank": "Paytm",
+   "kind": "wallet",
+   "needs": [
+    "^transaction details$",
+    "other transaction details",
+    "^upi ref no"
+   ],
+   "cols": {
+    "date": [
+     "^date$"
+    ],
+    "description": [
+     "^transaction details$"
+    ],
+    "counterparty": [
+     "other transaction details"
+    ],
+    "amount": [
+     "^amount$"
+    ],
+    "reference": [
+     "^upi ref no"
+    ],
+    "category": [
+     "^tags$"
+    ]
+   },
+   "dateFormat": "DMY",
+   "negativeIs": "expense"
+  }
+ ]
+}

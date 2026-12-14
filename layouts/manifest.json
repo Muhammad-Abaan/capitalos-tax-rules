@@ -1,0 +1,11 @@
+{
+ "published": "2026-12-14T20:27:52.975Z",
+ "packs": [
+  {
+   "id": "in-banks",
+   "version": 1,
+   "file": "packs/in-banks.json",
+   "sha256": "5e972fe83c8b0d274c94da0a6f4c287b70379dee7cfd6936045f135232eb42a7"
+  }
+ ]
+}
