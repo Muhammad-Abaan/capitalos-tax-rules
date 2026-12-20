@@ -1,0 +1,98 @@
+{
+    "app":  "polypus-pocket",
+    "version":  "1.1",
+    "code":  2,
+    "android":  "7.0",
+    "features":  [
+                     {
+                         "id":  "quick",
+                         "icon":  "type",
+                         "title":  "Write it down as you pay",
+                         "line":  "Type 250 swiggy hdfc card. It’s in Polypus when you’re back at your computer.",
+                         "screen":  "quick"
+                     },
+                     {
+                         "id":  "sms",
+                         "icon":  "sms",
+                         "title":  "Bank SMS, by themselves",
+                         "line":  "Each debit and credit message goes to Money in. Texts from people are never looked at.",
+                         "screen":  "sms"
+                     },
+                     {
+                         "id":  "apps",
+                         "icon":  "bell",
+                         "title":  "Payment apps too",
+                         "line":  "What Google Pay, PhonePe, Paytm and others tell you, caught the same way.",
+                         "screen":  "apps"
+                     },
+                     {
+                         "id":  "reports",
+                         "icon":  "report",
+                         "title":  "Reports that come to you",
+                         "line":  "What’s due this morning, your week and your month, as a notification you can open.",
+                         "screen":  "report"
+                     },
+                     {
+                         "id":  "closed",
+                         "icon":  "clock",
+                         "title":  "Works while it’s closed",
+                         "line":  "Messages are sent and reports arrive without opening it. Without internet, they wait on the phone.",
+                         "screen":  "sms"
+                     }
+                 ],
+    "needs":  [
+                  {
+                      "title":  "An Android phone",
+                      "line":  "Android {android} or newer"
+                  },
+                  {
+                      "title":  "Your Polypus account",
+                      "line":  "The same email and password as here"
+                  },
+                  {
+                      "title":  "Polypus on your computer",
+                      "line":  "Pocket sends to it. What the phone sends is picked up when Polypus is open there."
+                  },
+                  {
+                      "title":  "Internet, now and then",
+                      "line":  "What you write without it is sent later"
+                  }
+              ],
+    "asks":  [
+                 {
+                     "title":  "SMS",
+                     "line":  "To read bank messages as they arrive. Only from named senders, like VM-HDFCBK, and only ones about money."
+                 },
+                 {
+                     "title":  "Notification access",
+                     "line":  "To catch what payment apps tell you. Other apps’ notifications are ignored."
+                 },
+                 {
+                     "title":  "Show notifications",
+                     "line":  "For your reports"
+                 }
+             ],
+    "releases":  [
+                     {
+                         "version":  "1.1",
+                         "date":  "2026-12-20",
+                         "items":  [
+                                       "Reports: payments due today, your week and your month",
+                                       "Works while it’s closed",
+                                       "A Reports tab, with each one to open"
+                                   ]
+                     },
+                     {
+                         "version":  "1.0",
+                         "date":  "2026-12-18",
+                         "items":  [
+                                       "Quick lines",
+                                       "Bank SMS",
+                                       "Payment-app notifications",
+                                       "Everything sealed on the phone before it’s sent"
+                                   ]
+                     }
+                 ],
+    "size":  3493380,
+    "sha256":  "d669b2107a6963fc0a17dd46d6c34b42f23875c36c7bca4163a5d8d0dc603e8d"
+}
