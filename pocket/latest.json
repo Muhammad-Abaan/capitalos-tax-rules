@@ -1,14 +1,14 @@
 {
     "app":  "polypus-pocket",
-    "version":  "1.1",
-    "code":  2,
+    "version":  "1.2",
+    "code":  3,
     "android":  "7.0",
     "features":  [
                      {
                          "id":  "quick",
                          "icon":  "type",
                          "title":  "Write it down as you pay",
-                         "line":  "Type 250 swiggy hdfc card. It’s in Polypus when you’re back at your computer.",
+                         "line":  "Type or say 250 swiggy hdfc card. Your own accounts and categories are suggested as you go.",
                          "screen":  "quick"
                      },
                      {
@@ -29,8 +29,29 @@
                          "id":  "reports",
                          "icon":  "report",
                          "title":  "Reports that come to you",
-                         "line":  "What’s due this morning, your week and your month, as a notification you can open.",
+                         "line":  "What’s due this morning, your week, your month and any stretch of time you pick: drawn the way you choose, and every part opens.",
                          "screen":  "report"
+                     },
+                     {
+                         "id":  "today",
+                         "icon":  "sun",
+                         "title":  "Today, and on your home screen",
+                         "line":  "What’s left to spend, your day and what’s due, in the cards you choose; and widgets, four ready and as many as 24 of your own, made in Polypus.",
+                         "screen":  "today"
+                     },
+                     {
+                         "id":  "reminders",
+                         "icon":  "clock",
+                         "title":  "Reminders on time",
+                         "line":  "Bills, budgets, events, tasks and what else you chose: search them, mark one done or put it off, right from the notice.",
+                         "screen":  "reminders"
+                     },
+                     {
+                         "id":  "money",
+                         "icon":  "report",
+                         "title":  "Pay, and see it done",
+                         "line":  "Mark a bill paid, record an EMI, put money into a goal or note what a friend paid back; Polypus takes it in.",
+                         "screen":  "today"
                      },
                      {
                          "id":  "closed",
@@ -69,10 +90,86 @@
                  },
                  {
                      "title":  "Show notifications",
-                     "line":  "For your reports"
+                     "line":  "For your reports and reminders"
+                 },
+                 {
+                     "title":  "Exact alarms",
+                     "line":  "So a reminder comes at its minute. Android allows it without asking."
+                 },
+                 {
+                     "title":  "Microphone",
+                     "line":  "Only when you tap it, to say a payment. Your phone’s own voice service turns it into words."
+                 },
+                 {
+                     "title":  "Camera",
+                     "line":  "Only while its page is open, for a receipt or a UPI code."
                  }
              ],
     "releases":  [
+                     {
+                         "version":  "1.2",
+                         "date":  "2026-12-23",
+                         "items":  [
+                                       "Made again in black and white: a home page, a bar that floats, and a menu from the left",
+                                       "Today: what’s left to spend, your day, what’s due and more, in the cards you choose and your order",
+                                       "Widgets for the home screen: Today, Left to spend, Coming up, and Add a payment",
+                                       "Widgets you make in Polypus: any figure, list, chart or calendar, in your look; switch day, week and month and tick things off on the home screen",
+                                       "Your own widgets as cards on Today",
+                                       "What’s in every package: figures, charts and lists to open, search and tick",
+                                       "Every payment, with filters by day, category, account and amount",
+                                       "Whole spreadsheets: every row and cell, with zoom and find",
+                                       "Bills as a calendar you tear a day off: mark one paid, or add one",
+                                       "Lent and borrowed: each person and group, with every payment; record one, or say what arrived",
+                                       "Accounts as cards in a wallet, each with its passbook",
+                                       "Loans as the way down a hill, every instalment; record an EMI",
+                                       "Budgets, goals, things to buy and insurance, each drawn its own way",
+                                       "The forecast as weather, scenarios as roads, your plan as a mountain, decisions on a podium and allocations as a cut banknote",
+                                       "Risk as rings of defence, projects as buildings, capacity as shelves, your portfolio as an estate map and markets as a departures board",
+                                       "Tax as stamps and forms, categories as a card catalogue, Finance’s calendar as a dial, the overview as a dashboard and reports as newspapers",
+                                       "Horizon, the whole calendar: the day as a sky, the month as an almanac, the year in ink, the schedule as a diary, tasks on a notepad; every event and task opens",
+                                       "Tick tasks and their steps in Horizon, with Undo",
+                                       "Add, change and take out events and tasks in Horizon; for a repeat, one date, those after or all",
+                                       "Horizon’s Timeline, Planner and Your time, with budgets as hourglasses; plan a task into your week",
+                                       "Reply to events you’re invited to, and make new calendars and lists",
+                                       "About Pocket shows just the version",
+                                       "The back button closes what’s open over a page first",
+                                       "Says what comes to the phone and how, and asks first",
+                                       "Find anything in Polypus",
+                                       "Pull down to refresh",
+                                       "Add as a conversation: write a payment the way you’d say it, and see how it reads; or use the keypad",
+                                       "Your banks and the names they send as, kept the same as in Polypus; add one here when a bank changes its name",
+                                       "Reminders: everything coming, late and done, with search and kinds; Done and Tomorrow on the notice itself",
+                                       "Reports of your own, for any stretch of time",
+                                       "With your computer off, a report still comes on time and adds the payments this phone saw",
+                                       "Your own accounts, categories and people, suggested as you write and on the keypad",
+                                       "Say a payment: the words appear as you speak",
+                                       "Reports drawn in the form you choose: rivers, treemaps, calendars, dials, receipts and more, set in Polypus",
+                                       "Everything in a report opens: a category, a person, a day, an account, a bill, a payment, and each from the others",
+                                       "What Pocket may do: every permission, what it reads, and a switch that stops it at once",
+                                       "Sent to Polypus: find anything by day, date, where it came from or a word",
+                                       "Tells you when a newer version is out",
+                                       "Dashboards, whole: their real charts to press, filter and slice",
+                                       "Assay’s reports exactly as exported: to read, download as a file or PDF, and share",
+                                       "Quarry’s scripts as code, with their results; Data Studio’s queries step by step",
+                                       "Pages exactly as made, with checklists to tick",
+                                       "Atlas’s boards whole, to move around in",
+                                       "Money in checked from the phone, a slip at a time",
+                                       "Matching: what you marked as paid beside what your bank has",
+                                       "Share a statement or a bank message into Pocket from any app",
+                                       "Photograph a receipt, or share a screenshot, and fill in its payment beside it in Polypus",
+                                       "Scan a UPI code to write the payment down",
+                                       "Decimal, the calculator: sums in words, splits, loans, dates and units, with your own figures behind @",
+                                       "Insurance cards to hold out, with the policy number and a helpline to call",
+                                       "Your watchlist with prices of now, and as a card on Today",
+                                       "Can I afford it? Write a price on a blank tag and it answers",
+                                       "Messages in the profiles you share: rooms, pictures, files, votes and to-dos, with your computer off too",
+                                       "Opens on all your profiles, yours and shared; everything inside is of the one you pick",
+                                       "New messages as notifications while Pocket is closed, and Remind me on a room’s reminder",
+                                       "Changes in a shared profile: read what waits, add or decline it, and who changed what",
+                                       "To-dos, polls, notes, reminders, figures and things of the profile, made in its chat",
+                                       "What your own automations send you"
+                                   ]
+                     },
                      {
                          "version":  "1.1",
                          "date":  "2026-12-20",
@@ -93,6 +190,6 @@
                                    ]
                      }
                  ],
-    "size":  3493380,
-    "sha256":  "d669b2107a6963fc0a17dd46d6c34b42f23875c36c7bca4163a5d8d0dc603e8d"
+    "size":  6084039,
+    "sha256":  "8f9857ceb3d7cc78f0c4551eab3c1c01353c67ade3804d78c20abd6b7010c838"
 }
