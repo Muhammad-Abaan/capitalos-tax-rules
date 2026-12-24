@@ -1,7 +1,7 @@
 {
     "app":  "polypus-pocket",
-    "version":  "1.2",
-    "code":  3,
+    "version":  "1.3",
+    "code":  4,
     "android":  "7.0",
     "features":  [
                      {
@@ -82,7 +82,7 @@
     "asks":  [
                  {
                      "title":  "SMS",
-                     "line":  "To read bank messages as they arrive. Only from named senders, like VM-HDFCBK, and only ones about money."
+                     "line":  "To read bank messages as they arrive, and to look for those the phone didn’t hand it. Only from named senders, like VM-HDFCBK, and only ones about money."
                  },
                  {
                      "title":  "Notification access",
@@ -106,6 +106,15 @@
                  }
              ],
     "releases":  [
+                     {
+                         "version":  "1.3",
+                         "date":  "2026-12-24",
+                         "items":  [
+                                       "One profile is active: Pocket opens straight on it, and this phone’s bank messages go to it; change it under All profiles",
+                                       "Finds bank messages by itself when the phone doesn’t tell a closed Pocket of them, once you let it",
+                                       "Opens on the right page at once, without Home showing first"
+                                   ]
+                     },
                      {
                          "version":  "1.2",
                          "date":  "2026-12-23",
@@ -190,6 +199,6 @@
                                    ]
                      }
                  ],
-    "size":  6084039,
-    "sha256":  "8f9857ceb3d7cc78f0c4551eab3c1c01353c67ade3804d78c20abd6b7010c838"
+    "size":  6087551,
+    "sha256":  "4833408c7f60a864c3f8aaf3c0607a8291b76eee00245a43f4e88ea94a71a091"
 }
